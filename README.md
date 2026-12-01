@@ -1,4 +1,4 @@
-# **|Welcome to Edson Martins Hub|**
+# **|Welcome to Hub Edson Martins|**
 **Mestrando em Economia Aplicada | Pós-Graduado em Matemática para Empresas e Tecnologias | Licenciado em Estatística e Gestão de Informação**
 ### 🎯 Sobre Mim
 
